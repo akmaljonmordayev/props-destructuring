@@ -1,0 +1,21 @@
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 100px;
+}
+
+body {
+  background: linear-gradient(154.48deg, #2a5af7 4.61%, #ab229b 78.86%);
+  padding: 100px 0px;
+}
+
+h1 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 64px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  margin-left: 70px;
+}
